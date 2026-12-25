@@ -1,14 +1,14 @@
 {% from 'bootstrap5/form.html' import render_form %}
 {% from '_icons.html' import icon, brand_mark %}
 {#- Bump this when style.css / app.js change: static files are cached by browsers for a week (see main.py). -#}
-{% set asset_v = '20261124' %}
+{% set asset_v = '20261125' %}
 <!doctype html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="theme-color" content="#0C5B40">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>{% block title %}RoadAssist 24/7{% endblock %}</title>
+    <title>{% block title %}Rescue Lane 24/7{% endblock %}</title>
     <script>document.documentElement.classList.add('js');</script>
     <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/favicon.svg') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -42,7 +42,7 @@
 <footer class="site-footer">
     <div class="wrap footer-grid">
         <div class="footer-about">
-            <a class="brand brand-light" href="{{ url_for('home') }}">{{ brand_mark(36) }}<span class="brand-text">RoadAssist<span class="brand-247">24/7</span></span></a>
+            <a class="brand brand-light" href="{{ url_for('home') }}">{{ brand_mark(36) }}<span class="brand-text">Rescue Lane<span class="brand-247">24/7</span></span></a>
             <p>Emergency Roadside Assistance Anytime, Anywhere.</p>
             <a class="footer-phone" href="tel:+919876543210">{{ icon('phone', 18) }} +91 98765 43210</a>
         </div>
@@ -53,18 +53,18 @@
             <a href="{{ url_for('dashboard') }}">My dashboard</a>
         </nav>
         <nav class="footer-links" aria-label="Company">
-            <h2>RoadAssist</h2>
+            <h2>Rescue Lane</h2>
             <a href="{{ url_for('about') }}">About</a>
             <a href="{{ url_for('contact') }}">Contact</a>
             <a href="{{ url_for('feedback') }}">Feedback</a>
         </nav>
     </div>
     <div class="wrap footer-base">
-        <p>&copy; 2026 RoadAssist. All Rights Reserved.</p>
+        <p>&copy; 2026 Rescue Lane. All Rights Reserved.</p>
     </div>
 </footer>
 
-<a href="tel:+919876543210" class="floating-call" aria-label="Call RoadAssist now">{{ icon('phone', 24) }}<span class="floating-call-label">Call now</span></a>
+<a href="tel:+919876543210" class="floating-call" aria-label="Call Rescue Lane now">{{ icon('phone', 24) }}<span class="floating-call-label">Call now</span></a>
 
 <script src="{{ url_for('static', filename='js/app.js', v=asset_v) }}" defer></script>
 {% block scripts %}{% endblock %}

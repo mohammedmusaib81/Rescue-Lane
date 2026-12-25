@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
 {% from '_icons.html' import icon %}
 {% from '_macros.html' import status_badge, page_head, plate, service_icon, empty_art %}
-{% block title %}Dashboard - RoadAssist 24/7{% endblock %}
+{% block title %}Dashboard - Rescue Lane 24/7{% endblock %}
 {% block content %}
 {% call page_head('Welcome, ' ~ current_user.name) %}
     <a href="{{ url_for('profile') }}" class="btn btn-outline btn-sm">{{ icon('pencil', 18) }} Edit Profile</a>

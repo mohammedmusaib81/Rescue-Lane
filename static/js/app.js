@@ -1,4 +1,4 @@
-/* RoadAssist 24/7 — progressive enhancement.
+/* Rescue Lane 24/7 — progressive enhancement.
    Everything here is optional: pages, forms and links all work without this file. */
 (() => {
     'use strict';
